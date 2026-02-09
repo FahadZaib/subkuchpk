@@ -1,0 +1,9 @@
+
+{
+  "name": "SubKuch.pk - Premium Marketplace",
+  "description": "A high-performance, modular React 19 eCommerce platform featuring Gemini AI search, professional CMS dashboard, and real-time order tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
